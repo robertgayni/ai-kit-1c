@@ -1,0 +1,5 @@
+https://console.yandex.cloud/
+
+
+dez=ser:
+api-ключ:AQVNwMgNret0hes9e4tH5c1nKRdrqyMhXT6IQ3Qu
